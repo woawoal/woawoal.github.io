@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지윤정, AI 서비스 개발 포트폴리오</title>
+<meta name="description" content="사내 규정 AI 챗봇과 업무 앱을 기획부터 배포, 운영까지 맡은 지윤정의 포트폴리오. 돌려 볼 수 있는 아바타 둘레에 실제로 잰 숫자가 떠 있습니다.">
+<link rel="preload" href="./fonts/Pretendard-ko.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./styles.css">
+<script>document.documentElement.classList.add('js');</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="./hero.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="bar" id="bar">
+  <div class="container bar__row">
+    <a class="mark" href="#top" aria-label="맨 위로">지윤정</a>
+    <nav class="bar__nav" aria-label="페이지 안 이동">
+      <a href="#top" data-nav="top">홈</a>
+      <a href="#register" data-nav="register">프로젝트</a>
+      <a href="#method" data-nav="method">방식</a>
+      <a href="#team" data-nav="team">팀</a>
+      <a href="#contact" data-nav="contact">연락</a>
+    </nav>
+    <details class="menu">
+      <summary>차례</summary>
+      <ul>
+        <li><a href="#register">프로젝트</a></li>
+        <li><a href="#method">방식</a></li>
+        <li><a href="#team">팀</a></li>
+        <li><a href="#contact">연락</a></li>
+        <li><a href="./portfolio.pdf">PDF 5쪽</a></li>
+      </ul>
+    </details>
+    <div class="bar__actions">
+      <a class="btn btn--small btn--ghost" href="./portfolio.pdf">PDF 5쪽</a>
+      <a class="btn btn--small" href="mailto:work.yunjeong@gmail.com">메일 보내기</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="stage" data-stage>
+    <canvas role="img" aria-label="어둠 속에 선 지윤정의 아바타. 둘레에 실제로 잰 숫자와 기호가 빛으로 떠 있고, 드래그하면 돌아갑니다." tabindex="0"></canvas>
+    <p class="stage__bubble" data-stage-bubble hidden>안녕!</p>
+    <div class="hero__layer">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1 data-in style="--i: 0">문서로 답하는 AI를<br>만들고, 숫자로<br>검증해 배포합니다</h1>
+          <p class="lead" data-in style="--i: 1">이스트소프트 인턴으로 사내 규정 챗봇, 업무 앱, 보안 특화 AI 비서를 기획부터 배포, 운영까지 맡았습니다.</p>
+          <div class="hero__actions" data-in style="--i: 2">
+            <a class="btn btn--primary" href="mailto:work.yunjeong@gmail.com">메일 보내기</a>
+            <a class="btn btn--ghost" href="#register">프로젝트 여덟 보기</a>
+          </div>
+          <p class="hero__fact" data-in style="--i: 3"><span class="chip">2027.01</span> 서울에서 합류할 수 있습니다</p>
+        </div>
+        <dl class="hero__stats">
+          <div data-in style="--i: 3"><dt>13초</dt><dd>답변 완료 중앙값, 36초에서. 동시 100명 부하 시험</dd></div>
+          <div data-in style="--i: 4"><dt>1.66배</dt><dd>같은 4분 동안 답한 수, 챗봇 처리량</dd></div>
+          <div data-in style="--i: 5"><dt>8일</dt><dd>킥오프에서 개발 완료까지, 결재용 표 앱</dd></div>
+        </dl>
+        <div class="stage__tools">
+          <span class="stage__hint">드래그해서 돌려 보세요</span>
+          <button class="btn btn--small" type="button" data-stage-wave>손 흔들기</button>
+          <button class="btn btn--small" type="button" data-stage-toggle>멈추기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="register">
+  <div class="container">
+    <div class="head-block">
+      <h2>프로젝트 여덟</h2>
+      <p class="lead">사내 프로젝트 다섯과 팀 프로젝트 셋. 숫자는 전부 실제로 잰 값입니다.</p>
+    </div>
+    <div class="panels">
+      <article class="panel is-lead">
+        <div class="panel__head"><h3>01 사내 규정 AI 챗봇</h3><span class="when">2026.07부터 지금까지</span></div>
+        <div class="panel__body">
+          <span class="panel__fig">정답 60에서 67로</span>
+          <p class="panel__line">실제 직원 질문 71문항 테스트 질문지. 답변 완료 중앙값은 36초에서 13초로.</p>
+          <p class="panel__line">설계, 개발, 배포, 운영. 사내 메신저에 전사 공개. <a href="#case">고친 세 가지 보기</a></p>
+        </div>
+      </article>
+      <article class="panel is-3">
+        <div class="panel__head"><h3>02 결재용 표 앱</h3></div>
+        <div class="panel__body">
+          <span class="panel__fig">8일</span>
+          <p class="panel__line">킥오프부터 개발 완료까지. 2주 만에 전사 배포, 표 데이터 외부 전송 0건. 배포 뒤 피드백으로 가로 스크롤까지. <a href="#app">네 단계 보기</a></p>
+        </div>
+      </article>
+      <article class="panel is-3">
+        <div class="panel__head"><h3>03 공지 알림 경로</h3></div>
+        <div class="panel__body">
+          <span class="panel__fig">15초</span>
+          <p class="panel__line">게시 뒤 DM 도달까지. 새 인프라 0, 닷새 예상을 하루에. <a href="#noti">경로 보기</a></p>
+        </div>
+      </article>
+      <article class="panel is-lead">
+        <div class="panel__head"><h3>04 보안 특화 AI 비서</h3><span class="when">2026.11부터 지금까지</span></div>
+        <div class="panel__body">
+          <span class="panel__fig">자동 시험 988</span>
+          <p class="panel__line">말로 부탁하면 일정과 메일을 대신 처리하는 휴대폰 비서 프로토타입. 개인정보는 두 번 가리고, 밖으로 나가는 일은 확인 카드 뒤에만.</p>
+          <p class="panel__line">둘 중 화면, 대화 흐름, 보안 규칙 담당. 실기기에서 결함 4건을 찾아 고쳤습니다. <a href="#agent">구조 보기</a></p>
+        </div>
+      </article>
+      <article class="panel is-lead">
+        <div class="panel__head"><h3>05 폐쇄망 GPU 실습 환경</h3><span class="when">2026.11, 설계</span></div>
+        <div class="panel__body">
+          <span class="panel__fig">8종 초안</span>
+          <p class="panel__line">GPU 서버 여러 대를 쿠버네티스로 묶고 입구 하나로 팀 공간을 여는 교육용 환경. 서버를 받기 전에 설정, 스크립트, 문서, 시험을 끝냈습니다.</p>
+          <p class="panel__line">반입 목록 196건, 겹치는 회차의 GPU 나눠 쓰기까지. <a href="#lab">구성 보기</a></p>
+        </div>
+      </article>
+      <article class="panel">
+        <div class="panel__head"><h3>06 율맥(LexPulse)</h3><span class="when">2026.05부터 07까지</span></div>
+        <div class="panel__body">
+          <span class="panel__fig">R@5 +26%</span>
+          <p class="panel__line">공정거래 의결서 검색 RAG, 검색 개선 담당. 공모전 대상. <a href="#team">자세히</a></p>
+        </div>
+      </article>
+      <article class="panel">
+        <div class="panel__head"><h3>07 SchoolBridge</h3><span class="when">2026.04부터 05까지</span></div>
+        <div class="panel__body">
+          <span class="panel__fig">재현율 0.76에서 0.87로</span>
+          <p class="panel__line">가정통신문 할 일 추출 모델 담당. 과정 팀 프로젝트 최우수상. <a href="#team">자세히</a></p>
+        </div>
+      </article>
+      <article class="panel">
+        <div class="panel__head"><h3>08 NodeVelture</h3><span class="when">2026.06, 3주</span></div>
+        <div class="panel__body">
+          <span class="panel__fig">기억 검색 12/12</span>
+          <p class="panel__line">5명 중 팀장과 백엔드. 설정 모순 검수 정확도 95%, 과정 팀 프로젝트 장려상. <a href="#team">자세히</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tall section--band" id="case">
+  <div class="container">
+    <div class="doc-head"><h2>챗봇에서 고친 세 가지</h2>
+        <p class="lead">세 문제 모두 재현부터 하고, 고친 뒤 같은 기준으로 다시 쟀습니다.</p></div>
+        <figure class="fig sheet case__fig" id="d01">
+          <div class="scroll" tabindex="0" aria-label="도면 01, 좁은 화면에서는 옆으로 넘겨 볼 수 있습니다">
+            <svg class="diagram" viewBox="0 0 1280 340" role="img" aria-labelledby="d01-title d01-desc" style="min-width: 960px">
+              <title id="d01-title">도면 01, 사내 규정 챗봇의 답변 경로</title>
+              <desc id="d01-desc">직원 질문이 사내 메신저에서 API 서버로 들어와 경로 선택을 거쳐 단순 질문은 고정 파이프라인으로, 복합 질문은 에이전트 루프로 가고, 둘 다 하이브리드 검색을 지나 LLM이 출처를 붙여 답한다. 지식 문서는 주기 동기화로 검색 색인에 들어간다. 아래 치수선은 답변 완료 시간 중앙값이 36초에서 13초로 줄었음을 적는다.</desc>
+              <defs>
+                <marker id="d01-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><path class="head" d="M0,0 L8,3 L0,6 Z"/></marker>
+                <marker id="d01-arrow-off" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><path class="head head--off" d="M0,0 L8,3 L0,6 Z"/></marker>
+              </defs>
+              <g aria-hidden="true">
+                <path class="edge" d="M184,144 H230" marker-end="url(#d01-arrow)"/>
+                <path class="edge" d="M392,144 H438" marker-end="url(#d01-arrow)"/>
+                <path class="edge" d="M600,132 H616 Q624,132 624,124 V56 Q624,48 632,48 H646" marker-end="url(#d01-arrow)"/>
+                <path class="edge" d="M600,156 H616 Q624,156 624,164 V232 Q624,240 632,240 H646" marker-end="url(#d01-arrow)"/>
+                <path class="edge" d="M808,48 H824 Q832,48 832,56 V120 Q832,128 840,128 H854" marker-end="url(#d01-arrow)"/>
+                <path class="edge" d="M808,240 H824 Q832,240 832,232 V168 Q832,160 840,160 H854" marker-end="url(#d01-arrow)"/>
+                <path class="edge" d="M1016,144 H1062" marker-end="url(#d01-arrow)"/>
+                <path class="edge edge--off" d="M936,206 V178" marker-end="url(#d01-arrow-off)"/>
+
+                <rect class="mask" x="548" y="86" width="68" height="18"/>
+                <text class="lbl" x="614" y="100" text-anchor="end">단순 질문</text>
+                <rect class="mask" x="548" y="182" width="68" height="18"/>
+                <text class="lbl" x="614" y="196" text-anchor="end">복합 질문</text>
+                <rect class="mask" x="944" y="184" width="80" height="16"/>
+                <text class="lbl" x="948" y="197">주기 동기화</text>
+
+                <rect class="mask" x="24" y="112" width="160" height="64"/>
+                <rect class="box" x="24" y="112" width="160" height="64" rx="12"/>
+                <text class="name" x="104" y="139" text-anchor="middle">사내 메신저</text>
+                <text class="sub" x="104" y="157" text-anchor="middle">직원 질문</text>
+
+                <rect class="mask" x="232" y="112" width="160" height="64"/>
+                <rect class="box" x="232" y="112" width="160" height="64" rx="12"/>
+                <text class="name" x="312" y="139" text-anchor="middle">API 서버</text>
+                <text class="sub mono" x="312" y="157" text-anchor="middle">FastAPI, async</text>
+
+                <rect class="mask" x="440" y="112" width="160" height="64"/>
+                <rect class="box box--focal" x="440" y="112" width="160" height="64" rx="12"/>
+                <text class="name" x="520" y="139" text-anchor="middle">경로 선택</text>
+                <text class="sub" x="520" y="157" text-anchor="middle">단순 질문과 복합 질문</text>
+
+                <rect class="mask" x="648" y="16" width="160" height="64"/>
+                <rect class="box" x="648" y="16" width="160" height="64" rx="12"/>
+                <text class="name" x="728" y="43" text-anchor="middle">고정 파이프라인</text>
+                <text class="sub" x="728" y="61" text-anchor="middle">검색 한 번, 답 한 번</text>
+
+                <rect class="mask" x="648" y="208" width="160" height="64"/>
+                <rect class="box" x="648" y="208" width="160" height="64" rx="12"/>
+                <text class="name" x="728" y="235" text-anchor="middle">에이전트 루프</text>
+                <text class="sub" x="728" y="253" text-anchor="middle">재검색과 도구 호출</text>
+
+                <rect class="mask" x="856" y="112" width="160" height="64"/>
+                <rect class="box" x="856" y="112" width="160" height="64" rx="12"/>
+                <text class="name" x="936" y="139" text-anchor="middle">하이브리드 검색</text>
+                <text class="sub" x="936" y="157" text-anchor="middle">단어 색인 + 벡터</text>
+
+                <rect class="mask" x="1064" y="112" width="160" height="64"/>
+                <rect class="box" x="1064" y="112" width="160" height="64" rx="12"/>
+                <text class="name" x="1144" y="139" text-anchor="middle">LLM 답변 생성</text>
+                <text class="sub" x="1144" y="157" text-anchor="middle">답변, 출처, 문의처</text>
+
+                <rect class="mask" x="856" y="208" width="160" height="64"/>
+                <rect class="box box--off" x="856" y="208" width="160" height="64" rx="12"/>
+                <text class="name" x="936" y="235" text-anchor="middle">지식 문서 동기화</text>
+                <text class="sub" x="936" y="253" text-anchor="middle">노션, 청킹, 임베딩</text>
+
+                <line class="ext" x1="232" y1="184" x2="232" y2="328"/>
+                <line class="ext" x1="1224" y1="184" x2="1224" y2="328"/>
+                <line class="dim-line" x1="232" y1="320" x2="1224" y2="320"/>
+                <line class="dim-tick" x1="226" y1="326" x2="238" y2="314"/>
+                <line class="dim-tick" x1="1218" y1="326" x2="1230" y2="314"/>
+                <text class="val" x="220" y="324" text-anchor="end">36초</text>
+                <text class="val" x="1236" y="324">13초</text>
+                <rect class="mask" x="500" y="294" width="456" height="18"/>
+                <text class="lbl" x="728" y="308" text-anchor="middle">답변 완료 시간 중앙값, 수정 전 36초에서 수정 후 13초로 (동시 100명 부하 시험)</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption><b>도면 01</b> 운영 중인 실제 구조를 실명과 내부 식별자 없이 그렸습니다.</figcaption>
+        </figure>
+        <div class="doc">
+          <div class="prose measure">
+            <p>사내 규정 챗봇은 직원의 규정과 복지 질문에 회사 문서를 근거로 답합니다. 웹에서 검증한 뒤 사내 메신저에 전사 공개했고, 지금도 운영 중입니다.</p>
+            <div class="para"><h2 class="inline">정상처럼 보이는 오답.</h2> <p>출처까지 붙은 오답은 「답함」으로 집계돼 실패 목록에 뜨지 않았습니다. 실제 직원 질문 71문항으로 테스트 질문지를 만들고, 답을 만드는 단계마다 정답 문서가 남아 있는지 기록해 처음 사라진 단계를 고쳤습니다. 틀린 문장을 금지 예시로 넣으면 모델이 따라 쓴다는 것도 이때 확인했습니다.</p></div>
+            <div class="para"><h2 class="inline">하나를 풀면 옮겨 가는 병목.</h2> <p>모델 호출 한도를 열 배로 올렸는데 처리량은 절반이었습니다. 숨은 스레드 풀, 프로세서, 분당 토큰 한도 순으로 병목을 찾아 고쳤고, 동시 100명 부하 시험으로 전후를 비교했습니다.</p></div>
+            <div class="para"><h2 class="inline">동기화했는데 옛 답변.</h2> <p>문서를 고쳐 동기화해도 새 내용을 못 찾는 버그를 실제 데이터로 재현했습니다. 임베딩 실패와 검색 유사도 가설을 기각하고, 동기화가 벡터만 갱신하고 단어 색인과 문서 목록 캐시는 남겨 두던 것을 원인으로 잡아 무중단 교체로 고쳤습니다.</p></div>
+          </div>
+          <div class="aside">
+            <table class="measures">
+              <caption>수정 전과 후, 같은 기준으로 잰 값</caption>
+              <thead><tr><th>항목</th><th>전</th><th>후</th></tr></thead>
+              <tbody>
+                <tr><td>테스트 질문지 정답, 71문항</td><td class="num before">60</td><td class="num after">67</td></tr>
+                <tr><td>문서 밖 단정 오답</td><td class="num before">6/6</td><td class="num after">0/8</td></tr>
+                <tr><td>답변 완료 중앙값</td><td class="num before">36초</td><td class="num after">13초</td></tr>
+                <tr><td>첫 글자까지</td><td class="num before">29초</td><td class="num after">8.4초</td></tr>
+                <tr><td>4분 동안 완주, 동시 100명</td><td class="num before">567건</td><td class="num after">941건</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      
+  </div>
+</section>
+
+<section class="section" id="app">
+  <div class="container">
+    <div class="doc-head"><h2>결재용 표 앱, 네 단계</h2>
+        <p class="lead">결재 문서에 붙인 표가 모바일에서 테두리를 잃는 문제를 풀기 위해 만들었습니다. 임원진 요청 과제, 기획은 담당자와 함께, 개발은 혼자.</p></div>
+        <div class="zone">
+          <ol class="stages" aria-label="도면 02, 결재용 표 앱의 네 단계">
+            <li><h3>표 불러오기</h3><p>엑셀(xlsx), 워드(docx), 한글(hwp), 파워포인트(pptx), pdf</p></li>
+            <li><h3>웹 시트에서 편집</h3><p>엑셀처럼 고칩니다</p></li>
+            <li class="is-focal"><h3>표로 복사</h3><p>칸마다 줄바꿈 금지, 글자 폭대로 열 너비</p></li>
+            <li><h3>결재 문서에 붙이기</h3><p>PC와 모바일 모두 가로 스크롤, 테두리 그대로</p></li>
+          </ol>
+          <span class="zone__label">1단계부터 3단계까지 사용자 브라우저 안에서만 동작, 서버와 DB 없음</span>
+        </div>
+        <p class="measure">결재 표에는 금액 같은 민감한 정보가 담기므로 표 데이터가 회사 밖으로 나가지 않게 하는 데 가장 집중했습니다. 네트워크 기록으로 외부 전송 0건을 재고, 킥오프 8일 만에 개발을 마쳐 2주 만에 전사 배포했으며, 배포 뒤 실제 파일 9종을 끝까지 점검해 오류 0건을 확인했습니다.</p>
+        <p class="measure">전사 배포 뒤 한 달은 운영이었습니다. 이미지로 붙인 표는 확대만 되고 가로 스크롤이 안 된다는 경영진 피드백에, 코드보다 붙여넣기 실험 여섯 가지를 먼저 만들어 결재 시스템에 붙여 보고 되는 꼴만 구현했습니다. 같은 날 네 차례 배포해 Windows, Mac, iPhone, Galaxy에서 가로 스크롤을 확인했고, 직원 문의였던 천 단위 구분과 통화 표시는 당일 반영했으며, 열 너비는 글자를 치는 동안 자동으로 맞게 했습니다.</p>
+      
+  </div>
+</section>
+
+<section class="section section--rule" id="noti">
+  <div class="container">
+    <div class="doc-head"><h2>알림 봇을 되살리지 않고 챗봇에 맡기기</h2>
+        <p class="lead">공지를 직원에게 DM으로 보내던 전용 봇의 클라우드 리소스가 삭제된 상태였습니다.</p></div>
+        <figure class="fig sheet case__fig" id="d03">
+          <div class="scroll" tabindex="0" aria-label="도면 03, 좁은 화면에서는 옆으로 넘겨 볼 수 있습니다">
+            <svg class="diagram" viewBox="0 0 960 280" role="img" aria-labelledby="d03-title d03-desc" style="min-width: 760px">
+              <title id="d03-title">도면 03, 공지 알림 발송 경로</title>
+              <desc id="d03-desc">관리자 웹에서 게시한 공지가 알림 서버의 발송 대기열에 쌓이면, 운영 중인 챗봇이 대기열을 가져가 직원에게 DM으로 보낸다. 리소스가 삭제된 전용 알림 봇으로 가던 이전 경로는 멈춰 있다.</desc>
+              <defs>
+                <marker id="d03-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><path class="head" d="M0,0 L8,3 L0,6 Z"/></marker>
+                <marker id="d03-arrow-off" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><path class="head head--off" d="M0,0 L8,3 L0,6 Z"/></marker>
+              </defs>
+              <g aria-hidden="true">
+                <path class="edge" d="M200,80 H254" marker-end="url(#d03-arrow)"/>
+                <path class="edge" d="M432,80 H486" marker-end="url(#d03-arrow)"/>
+                <path class="edge" d="M664,80 H718" marker-end="url(#d03-arrow)"/>
+                <path class="edge edge--off" d="M344,112 V216 Q344,224 352,224 H486" marker-end="url(#d03-arrow-off)"/>
+                <rect class="mask" x="352" y="158" width="60" height="18"/>
+                <text class="lbl" x="356" y="172">이전 경로</text>
+
+                <rect class="mask" x="24" y="48" width="176" height="64"/>
+                <rect class="box" x="24" y="48" width="176" height="64" rx="12"/>
+                <text class="name" x="112" y="75" text-anchor="middle">관리자 웹</text>
+                <text class="sub" x="112" y="93" text-anchor="middle">공지 게시</text>
+
+                <rect class="mask" x="256" y="48" width="176" height="64"/>
+                <rect class="box" x="256" y="48" width="176" height="64" rx="12"/>
+                <text class="name" x="344" y="75" text-anchor="middle">알림 서버</text>
+                <text class="sub" x="344" y="93" text-anchor="middle">발송 대기열</text>
+
+                <rect class="mask" x="488" y="48" width="176" height="64"/>
+                <rect class="box box--focal" x="488" y="48" width="176" height="64" rx="12"/>
+                <text class="name" x="576" y="75" text-anchor="middle">운영 중인 챗봇</text>
+                <text class="sub" x="576" y="93" text-anchor="middle">대기열을 가져가 발송</text>
+
+                <rect class="mask" x="720" y="48" width="176" height="64"/>
+                <rect class="box" x="720" y="48" width="176" height="64" rx="12"/>
+                <text class="name" x="808" y="75" text-anchor="middle">직원 DM</text>
+                <text class="sub" x="808" y="93" text-anchor="middle">카드, 참여 기록</text>
+
+                <rect class="mask" x="488" y="192" width="176" height="64"/>
+                <rect class="box box--off" x="488" y="192" width="176" height="64" rx="12"/>
+                <text class="name" x="576" y="219" text-anchor="middle">전용 알림 봇</text>
+                <text class="sub" x="576" y="237" text-anchor="middle">클라우드 리소스 삭제됨</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption><b>도면 03</b> 되살리는 대신, 이미 운영 중인 챗봇이 알림 서버의 대기열을 가져가 보내게 바꿨습니다.</figcaption>
+        </figure>
+        <p class="measure">새 인프라 0, 약 5일로 예상한 개발을 하루에 끝냈고, 게시 15초 뒤 DM 도달을 실측했습니다. 팀 단위 시범에서 자동 리마인드 3회차가 모두 나갔고, 시범 중 다른 법인이 발송 대상에 섞이는 화면 결함을 발견해 바로잡았습니다.</p>
+        <p class="measure">11월에는 운영 중인 서비스 넷을 읽기 전용으로 다시 점검해 고칠 후보 17건을 위험 순으로 적고, 공지 알림 몫 9건을 하루에 고쳐 배포했습니다. 공개돼 있던 API 문서 화면을 닫고, 보안 응답 헤더와 첨부 권한을 더하고, 웹 런타임 취약점 high 5건을 0으로 만들었습니다.</p>
+
+  </div>
+</section>
+
+<section class="section section--tall section--band" id="agent">
+  <div class="container">
+    <div class="doc-head"><h2>보안 특화 AI 비서, 규칙이 먼저</h2>
+        <p class="lead">휴대폰에서 일정과 메일을 대신 처리하는 비서 프로토타입입니다. 정체성은 믿고 맡길 수 있는 보안입니다.</p></div>
+        <figure class="fig sheet case__fig" id="d05">
+          <div class="scroll" tabindex="0" aria-label="도면 05, 좁은 화면에서는 옆으로 넘겨 볼 수 있습니다">
+            <svg class="diagram" viewBox="0 0 960 300" role="img" aria-labelledby="d05-title d05-desc" style="min-width: 760px">
+              <title id="d05-title">도면 05, 보안 특화 AI 비서의 처리 경로</title>
+              <desc id="d05-desc">휴대폰 화면이 개인정보를 한 번 가린 글을 비서 서버로 보내고, 서버는 규칙을 먼저 적용하고 한 번 더 가린 뒤 규칙에 안 걸린 말만 AI 모델로 보낸다. 캘린더와 메일은 OAuth 토큰으로 필요한 권한만 쓰고, 공공 예약 화면은 결제 직전에 멈춘다. 밖으로 나가는 일은 확인 카드에서 진행을 눌러야만 실행된다.</desc>
+              <defs>
+                <marker id="d05-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><path class="head" d="M0,0 L8,3 L0,6 Z"/></marker>
+              </defs>
+              <g aria-hidden="true">
+                <path class="edge" d="M200,140 H254" marker-end="url(#d05-arrow)"/>
+                <path class="edge" d="M432,128 H448 Q456,128 456,120 V56 Q456,48 464,48 H486" marker-end="url(#d05-arrow)"/>
+                <path class="edge" d="M432,140 H486" marker-end="url(#d05-arrow)"/>
+                <path class="edge" d="M432,152 H448 Q456,152 456,160 V224 Q456,232 464,232 H486" marker-end="url(#d05-arrow)"/>
+
+                <rect class="mask" x="204" y="118" width="48" height="16"/>
+                <text class="lbl" x="228" y="130" text-anchor="middle">가린 글</text>
+
+                <rect class="mask" x="24" y="108" width="176" height="64"/>
+                <rect class="box" x="24" y="108" width="176" height="64" rx="12"/>
+                <text class="name" x="112" y="135" text-anchor="middle">휴대폰</text>
+                <text class="sub" x="112" y="153" text-anchor="middle">화면, 1차 가림, 암호화 보관</text>
+
+                <rect class="mask" x="256" y="108" width="176" height="64"/>
+                <rect class="box box--focal" x="256" y="108" width="176" height="64" rx="12"/>
+                <text class="name" x="344" y="135" text-anchor="middle">비서 서버</text>
+                <text class="sub" x="344" y="153" text-anchor="middle">규칙 먼저, 2차 가림, 확인 카드</text>
+
+                <rect class="mask" x="488" y="16" width="176" height="64"/>
+                <rect class="box" x="488" y="16" width="176" height="64" rx="12"/>
+                <text class="name" x="576" y="43" text-anchor="middle">AI 모델</text>
+                <text class="sub" x="576" y="61" text-anchor="middle">규칙에 안 걸린 말만</text>
+
+                <rect class="mask" x="488" y="108" width="176" height="64"/>
+                <rect class="box" x="488" y="108" width="176" height="64" rx="12"/>
+                <text class="name" x="576" y="135" text-anchor="middle">캘린더, 메일</text>
+                <text class="sub" x="576" y="153" text-anchor="middle">OAuth, 필요한 권한만</text>
+
+                <rect class="mask" x="488" y="200" width="176" height="64"/>
+                <rect class="box" x="488" y="200" width="176" height="64" rx="12"/>
+                <text class="name" x="576" y="227" text-anchor="middle">공공 예약 화면</text>
+                <text class="sub" x="576" y="245" text-anchor="middle">결제 직전에 멈춤</text>
+
+                <rect class="mask" x="720" y="108" width="216" height="64"/>
+                <rect class="box box--off" x="720" y="108" width="216" height="64" rx="12"/>
+                <text class="name" x="828" y="135" text-anchor="middle">비밀번호, 메일 본문</text>
+                <text class="sub" x="828" y="153" text-anchor="middle">서버와 AI로 가지 않음</text>
+
+                <rect class="mask" x="110" y="276" width="470" height="18"/>
+                <text class="lbl" x="344" y="290" text-anchor="middle">일정 넣기, 초대, 예약처럼 밖으로 나가는 일은 확인 카드에서 진행을 눌러야만 실행</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption><b>도면 05</b> 휴대폰과 서버가 한 번씩 가린 글만 AI로 가고, 밖으로 나가는 일은 확인 카드 뒤에만 실행됩니다.</figcaption>
+        </figure>
+        <div class="doc">
+          <div class="prose measure">
+            <p>둘이 만듭니다. 제 몫은 화면 전부, 대화 순서, 보안 규칙, 실계정과 실기기 확인이고, 동료가 바깥 서비스를 붙입니다. 시장의 AI 비서 앱 화면 35장을 재서 같은 배치로 하루 만에 만들고, 디자인을 확정한 뒤 기능을 붙였습니다.</p>
+            <div class="para"><h2 class="inline">규칙이 먼저, AI는 나머지.</h2> <p>문자 검사, 일정, 피해 안내처럼 정해진 말은 규칙이 정해진 문구로 답하고, 어느 규칙에도 안 걸린 말만 AI에게 묻습니다. AI가 고른 일도 규칙과 같은 기능으로 처리해서 보안 단계를 건너뛰지 못합니다.</p></div>
+            <div class="para"><h2 class="inline">가림은 두 번, 실행은 확인 뒤.</h2> <p>주민번호, 카드, 계좌, 전화 같은 값은 휴대폰에서 한 번, 서버에서 한 번 가린 뒤에만 밖으로 나갑니다. 일정 넣기, 초대, 예약처럼 밖으로 나가는 일은 확인 카드에서 진행을 눌러야만 실행됩니다. 가림 규칙은 한 벌의 시험 자료로 화면과 서버 양쪽에서 같이 시험합니다.</p></div>
+            <div class="para"><h2 class="inline">비밀번호는 받지 않습니다.</h2> <p>계정 연결은 OAuth로 그때 필요한 권한만 요청합니다. 토큰 보관 방식 네 가지를 비교한 문서로 사내 테스트, 실서비스, 정식 단계의 방향을 정했고, 보안 처리는 서비스마다가 아니라 대화 쪽에서 공통으로 감싸 서비스가 늘어도 빠지지 않게 했습니다.</p></div>
+          </div>
+          <div class="aside">
+            <table class="measures">
+              <caption>12월 4일 기준, 확인한 것</caption>
+              <thead><tr><th>항목</th><th>값</th></tr></thead>
+              <tbody>
+                <tr><td>서버 자동 시험</td><td class="num after">946</td></tr>
+                <tr><td>웹 시험</td><td class="num after">42</td></tr>
+                <tr><td>캘린더와 메일, 실제 계정으로 확인</td><td class="num after">12.03</td></tr>
+                <tr><td>안드로이드 실기기에서 찾아 고친 결함</td><td class="num after">4건</td></tr>
+                <tr><td>붙어 있는 바깥 서비스 파일</td><td class="num after">21개</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+  </div>
+</section>
+
+<section class="section section--rule" id="lab">
+  <div class="container">
+    <div class="doc-head"><h2>폐쇄망 GPU 실습 환경, 네 단계</h2>
+        <p class="lead">교육 과정 훈련생이 팀별로 쓰는 GPU 실습 환경입니다. 서버를 받기 전에 설정, 스크립트, 문서, 시험 8종을 끝냈습니다.</p></div>
+        <div class="zone">
+          <ol class="stages" aria-label="도면 06, 폐쇄망 GPU 실습 환경의 네 단계">
+            <li><h3>바깥에서 만들어 반입</h3><p>이미지 18, 차트 3, 패키지 175를 목록대로</p></li>
+            <li class="is-focal"><h3>입구 하나로 로그인</h3><p>JupyterHub, 명단 한 장으로 계정과 배정표</p></li>
+            <li><h3>배정 서버에 팀 공간</h3><p>노트북, VS Code, 터미널, GPU 1장</p></li>
+            <li><h3>기록과 사용량</h3><p>MLflow 실험 기록, GPU 사용량 한 화면</p></li>
+          </ol>
+          <span class="zone__label">GPU 서버 여러 대를 쿠버네티스 클러스터 하나로, 인터넷이 끊긴 폐쇄망</span>
+        </div>
+        <p class="measure">「GPU 자원 분배기」로 들어온 지시를 착수 전 질문 열 개로 되물어, 개인이 GPU를 고르는 분배기가 아니라 팀마다 고정 배정하는 교육 환경으로 다시 정의했습니다. 회차가 겹쳐 팀 수가 GPU 수를 넘는 경우는 GPU 시간 나눠 쓰기와 회차 열기 전 남은 자리 검사로 받아 냈고, 구성 요소 여덟 개마다 로컬 시험을 붙여 서버가 오기 전에 통과시켰습니다. 실제 설치는 서버 접근이 열린 뒤입니다.</p>
+
+  </div>
+</section>
+
+<section class="section" id="method">
+  <div class="container">
+    <div class="head-block">
+      <h2>일하는 방식 세 가지</h2>
+      <p class="lead">사내 프로젝트 다섯에서 되풀이된 것만 적었습니다.</p>
+    </div>
+    <div class="three">
+      <article class="panel">
+        <div class="panel__head"><h3>측정부터 만듭니다</h3></div>
+        <div class="panel__body">
+          <p>고치기 전에 테스트 질문지, 평가셋, 부하 시험부터 만들고 수정 전후를 같은 기준으로 비교합니다. 처방이 필요한지도 먼저 잽니다. 사고 한 건을 배경 유무 짝 51문항으로 153회 재서, 배경이 정답 순위를 밀기는 해도 틀리게 하지는 않는다는 것을 확인하고 일반 처방을 넣지 않았습니다.</p>
+          <p class="panel__line">71문항 테스트 질문지, 51문항 짝 시험지, 동시 100명</p>
+        </div>
+      </article>
+      <article class="panel">
+        <div class="panel__head"><h3>원인을 단계로 좁힙니다</h3></div>
+        <div class="panel__body">
+          <p>단계마다 기록해 처음 어긋난 지점을 찾고, 기각한 가설도 문서로 남깁니다. 코드로 알 수 없는 것은 실험으로 먼저 봅니다.</p>
+          <p class="panel__line">정상처럼 보이는 오답, 동기화 버그, 붙여넣기 실험 여섯</p>
+        </div>
+      </article>
+      <article class="panel">
+        <div class="panel__head"><h3>지킬 것은 구조로 막습니다</h3></div>
+        <div class="panel__body">
+          <p>꼭 지켜야 할 규칙은 코드로, 민감한 데이터는 밖으로 나갈 길이 없는 설계로 막습니다.</p>
+          <p class="panel__line">코드 단계 차단, 서버 없는 표 앱, 비서의 확인 카드</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tall section--band" id="team">
+  <div class="container">
+    <div class="head-block">
+      <h2>팀 프로젝트 셋</h2>
+      <p class="lead">06부터 08까지, 제 몫을 따로 적었습니다.</p>
+    </div>
+    <div class="rows">
+      <article class="panel">
+        <div class="panel__body">
+          <h3>06 율맥(LexPulse), 공정거래 의결서 검색 RAG</h3>
+          <div class="line">
+            <p>의결서 500건(청크 31,877개)을 자연어로 검색해 근거 본문을 발췌합니다. 외부 호출 0, 모델 8B 이하, 응답 30초 이내, 인터넷 차단 환경이라는 대회 제약을 모두 맞췄습니다.</p>
+            <p>제 몫은 단어 검색과 임베딩 2종의 순위를 RRF로 합치는 3-way 하이브리드 검색을 조사해 적용한 것입니다. 임베딩 하나만 쓸 때보다 높아 조합으로 확정했고, 팀은 이후 재순위와 발췌형 답변 개선을 거쳐 대상을 받았습니다.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+    <figure class="fig sheet" id="d04" style="max-width: 60rem">
+      <div class="scroll" tabindex="0" aria-label="도면 04, 좁은 화면에서는 옆으로 넘겨 볼 수 있습니다">
+        <svg class="diagram" viewBox="0 0 640 232" role="img" aria-labelledby="d04-title d04-desc" style="min-width: 560px">
+          <title id="d04-title">도면 04, 검색 구성별 정답 포함 비율</title>
+          <desc id="d04-desc">자체 평가 200개 질의 기준 상위 5개 결과의 정답 포함 비율. 적용 전 0.170, KURE 단독 0.205, e5-large 단독 0.210, 단어 검색과 임베딩 2종을 합친 3-way 적용 0.215.</desc>
+          <g aria-hidden="true">
+            <line class="axis" x1="344" y1="16" x2="344" y2="208"/>
+            <line class="axis" x1="520" y1="16" x2="520" y2="208"/>
+            <line class="axis axis--base" x1="168" y1="16" x2="168" y2="208"/>
+            <text class="tick" x="168" y="224" text-anchor="middle">0</text>
+            <text class="tick" x="344" y="224" text-anchor="middle">0.10</text>
+            <text class="tick" x="520" y="224" text-anchor="middle">0.20</text>
+
+            <text class="name" x="152" y="45" text-anchor="end">적용 전</text>
+            <rect class="mask" x="168" y="24" width="299" height="32"/>
+            <rect class="bar" x="168" y="24" width="299" height="32" rx="8"/>
+            <text class="val" x="475" y="45">0.170</text>
+
+            <text class="name" x="152" y="93" text-anchor="end">KURE 단독</text>
+            <rect class="mask" x="168" y="72" width="361" height="32"/>
+            <rect class="bar" x="168" y="72" width="361" height="32" rx="8"/>
+            <text class="val" x="537" y="93">0.205</text>
+
+            <text class="name" x="152" y="141" text-anchor="end">e5-large 단독</text>
+            <rect class="mask" x="168" y="120" width="370" height="32"/>
+            <rect class="bar" x="168" y="120" width="370" height="32" rx="8"/>
+            <text class="val" x="546" y="141">0.210</text>
+
+            <text class="name" x="152" y="189" text-anchor="end">3-way 적용</text>
+            <rect class="mask" x="168" y="168" width="378" height="32"/>
+            <rect class="bar bar--focal" x="168" y="168" width="378" height="32" rx="8"/>
+            <text class="val" x="554" y="189">0.215</text>
+          </g>
+        </svg>
+      </div>
+      <figcaption><b>도면 04</b> 검색 구성별 정답 포함 비율(R@5), 자체 평가 200개 질의. 상위 5개 결과 안에 정답 의결서가 들어가는 비율이고, 평균 역순위(MRR)도 0.092에서 0.114로 올랐습니다.</figcaption>
+    </figure>
+    <div class="rows">
+      <article class="panel">
+        <div class="panel__body">
+          <h3>07 SchoolBridge, 가정통신문 할 일 추출</h3>
+          <div class="line">
+            <p>다문화 가정 학부모가 가정통신문의 할 일을 놓치지 않도록 할 일 추출, 분류, 8개 언어 번역, 음성 안내로 잇는 서비스. 5명 중 제 몫은 KoELECTRA 이진 분류 모델이었습니다.</p>
+            <p>준비물과 복장 안내를 모델이 버리는 원인을 학습 데이터 전수조사로 찾았더니, 해당 패턴의 정답 샘플이 거의 없었습니다. 취약 7패턴을 실제 통신문 문체로 448문장 증강하고 평가는 학습에 쓰지 않은 학교로 고정해, 처음 보는 학교 5,388문장 기준 재현율을 0.76에서 0.87로 올렸습니다.</p>
+            <p class="ev">과정 팀 프로젝트 최우수상, 모델은 Hugging Face Hub에 배포</p>
+          </div>
+        </div>
+      </article>
+      <article class="panel">
+        <div class="panel__body">
+          <h3>08 NodeVelture, AI 작가와 함께 쓰는 단편 소설</h3>
+          <div class="line">
+            <p>5명 중 팀장과 백엔드를 맡아 모델 폴백 체인(Gemini, Groq, OpenAI 순, 키 순환, 에러 5분류)을 LangChain 없이 구현하고, 기억, 검수, 문체 RAG 3종을 설계해 GCP Cloud Run에 배포했습니다.</p>
+            <p>글을 쓴 모델이 자기 글을 채점하면 점수가 후하게 나올 수 있어 다른 회사 모델로 다시 채점하자고 제안했고, 문체 우위 +1.00은 ±0으로 사라졌습니다. 이후 모든 평가를 독립 모델로 통일했습니다.</p>
+            <p class="ev">기억 검색 12/12, 설정 모순 검수 정확도 95%, 첫 응답 중앙값 8.7초에서 5.9초, 과정 팀 프로젝트 장려상</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tall" id="contact">
+  <div class="container">
+    <div class="doc-head"><h2>연락</h2>
+        <p class="lead">메일이 가장 빠릅니다. 2027년 1월부터 서울에서 일할 수 있습니다.</p></div>
+        <div class="contact-grid">
+          <div><h3>메일</h3><p class="big"><a href="mailto:work.yunjeong@gmail.com">work.yunjeong@gmail.com</a></p></div>
+          <div><h3>GitHub</h3><p class="big"><a href="https://github.com/woawoal">github.com/woawoal</a></p></div>
+          <div><h3>자세한 판</h3><p class="big"><a href="./portfolio.pdf">포트폴리오 PDF 5쪽</a></p><p class="panel__line">같은 내용의 인쇄판, 실명과 내부 식별자 없음</p></div>
+        </div>
+      
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="line">
+      <p>지윤정, AI 서비스 개발 포트폴리오. 사내 프로젝트 01부터 05는 실명, 내부 식별자, 문서 원문을 뺀 일반화 판입니다.</p>
+      <p>아바타와 빛 글자는 three.js(MIT)로 코드에서 만들었고, 글꼴은 Pretendard(OFL)입니다.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const bar = document.getElementById('bar');
+  let last = window.scrollY, ticking = false;
+  const onScroll = () => {
+    const y = window.scrollY;
+    if (y > 160 && y > last + 4) bar.classList.add('is-hidden');
+    else if (y < last - 4 || y <= 160) bar.classList.remove('is-hidden');
+    last = y; ticking = false;
+  };
+  window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  const menu = document.querySelector('.menu');
+  if (menu) menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => menu.removeAttribute('open')));
+  // the lit pill follows the section in view
+  const links = [...document.querySelectorAll('[data-nav]')];
+  const byId = Object.fromEntries(links.map((a) => [a.dataset.nav, a]));
+  const order = ['top', 'register', 'case', 'app', 'noti', 'agent', 'lab', 'method', 'team', 'contact'];
+  const owner = { top: 'top', register: 'register', case: 'register', app: 'register', noti: 'register', agent: 'register', lab: 'register', method: 'method', team: 'team', contact: 'contact' };
+  const seen = new Set();
+  const light = () => {
+    const cur = order.filter((id) => seen.has(id)).pop() || 'top';
+    links.forEach((a) => a.classList.toggle('is-active', a === byId[owner[cur]]));
+  };
+  const io = new IntersectionObserver((es) => { es.forEach((e) => { e.isIntersecting ? seen.add(e.target.id) : seen.delete(e.target.id); }); light(); }, { rootMargin: '-45% 0px -50% 0px' });
+  order.forEach((id) => { const el = document.getElementById(id); if (el) io.observe(el); });
+  light();
+})();
+</script>
+</body>
+</html>

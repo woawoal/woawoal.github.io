@@ -1,0 +1,32 @@
+@font-face { font-family: "Pretendard Variable"; font-weight: 45 920; font-style: normal; font-display: swap; src: url("./fonts/Pretendard-ko.woff2") format("woff2-variations"); }
+:root {
+  color-scheme: dark;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 3.2vw + 0.6rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(1.75rem, 2vw + 1rem, 3rem); --text-title: clamp(1.125rem, 0.5vw + 0.875rem, 1.375rem); --text-lead: clamp(1.0625rem, 0.3vw + 0.95rem, 1.25rem);
+  --text-figure: clamp(2.5rem, 2.8vw + 1rem, 3.75rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(72% 0.17 27); --color-success: oklch(80% 0.14 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* 어둠: 남색 밤, 흰 글자, 빛은 라임 하나 */
+  --color-paper: oklch(17% 0.034 256); --color-paper-2: oklch(21% 0.034 256); --color-paper-3: oklch(25.5% 0.034 256);
+  --color-ink: oklch(95% 0.008 250); --color-ink-2: oklch(79% 0.014 250); --color-muted: oklch(66% 0.02 250);
+  --color-rule: oklch(29% 0.03 256); --color-rule-2: oklch(36% 0.03 256);
+  --color-accent: oklch(85% 0.15 150); --color-accent-ink: oklch(17% 0.034 256); --color-focus: oklch(83% 0.16 150);
+  --color-field: oklch(17% 0.034 256);
+  /* 히어로 장면 전용: 아바타 재질과 빛 구름 (캔버스가 읽는다) */
+  --figure-skin: oklch(90% 0.035 62); --figure-hair: oklch(15% 0.012 280); --figure-cheek: oklch(78% 0.12 15);
+  --figure-navy: oklch(31% 0.075 265); --figure-navy-2: oklch(25% 0.07 265); --figure-white: oklch(95% 0.008 90); --figure-ink: oklch(14% 0.02 260);
+  --holo-1: oklch(85% 0.2 140); --holo-2: oklch(94% 0.11 105); --holo-3: oklch(80% 0.15 58); --holo-4: oklch(82% 0.1 238);
+  --bloom-1: oklch(72% 0.15 125 / 0.3); --bloom-2: oklch(60% 0.1 250 / 0.36);
+  --texture-opacity: 0.05;
+  --font-display: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; --font-body: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-outlier: "Pretendard Variable", "Pretendard", system-ui, sans-serif; --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --radius-card: 20px; --radius-input: 999px; --radius-pill: 999px; --rule-hair: 1px; --rule-heavy: 2px;
+  --shadow-card: 0 1px 2px oklch(10% 0.02 256 / 0.5);
+  --tracking-display: -0.025em; --display-weight: 700;
+}
