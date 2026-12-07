@@ -1,32 +1,32 @@
 @font-face { font-family: "Pretendard Variable"; font-weight: 45 920; font-style: normal; font-display: swap; src: url("./fonts/Pretendard-ko.woff2") format("woff2-variations"); }
 :root {
-  color-scheme: dark;
+  color-scheme: light;
   --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
   --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
-  --text-display-s: clamp(2.25rem, 3.2vw + 0.6rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
-  --text-section: clamp(1.75rem, 2vw + 1rem, 3rem); --text-title: clamp(1.125rem, 0.5vw + 0.875rem, 1.375rem); --text-lead: clamp(1.0625rem, 0.3vw + 0.95rem, 1.25rem);
-  --text-figure: clamp(2.5rem, 2.8vw + 1rem, 3.75rem);
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --text-name: clamp(3.75rem, 8.6vw, 7rem);
+  --text-section: clamp(2.5rem, 5.2vw, 4.5rem);
+  --text-project: clamp(1.9rem, 3.4vw, 2.75rem);
+  --text-title: clamp(1.0625rem, 0.4vw + 0.95rem, 1.1875rem);
+  --text-lead: 1.0625rem;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
   --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
-  --color-error: oklch(72% 0.17 27); --color-success: oklch(80% 0.14 150);
-  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
-  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --container: 1280px; --gutter: clamp(16px, 4vw, 64px); --gap-columns: 28px; --section-gap: 112px;
+  --z-raised: 10; --z-sticky: 20; --z-nav: 50; --z-modal: 100;
 
-  /* 어둠: 남색 밤, 흰 글자, 빛은 라임 하나 */
-  --color-paper: oklch(17% 0.034 256); --color-paper-2: oklch(21% 0.034 256); --color-paper-3: oklch(25.5% 0.034 256);
-  --color-ink: oklch(95% 0.008 250); --color-ink-2: oklch(79% 0.014 250); --color-muted: oklch(66% 0.02 250);
-  --color-rule: oklch(29% 0.03 256); --color-rule-2: oklch(36% 0.03 256);
-  --color-accent: oklch(85% 0.15 150); --color-accent-ink: oklch(17% 0.034 256); --color-focus: oklch(83% 0.16 150);
-  --color-field: oklch(17% 0.034 256);
-  /* 히어로 장면 전용: 아바타 재질과 빛 구름 (캔버스가 읽는다) */
-  --figure-skin: oklch(90% 0.035 62); --figure-hair: oklch(15% 0.012 280); --figure-cheek: oklch(78% 0.12 15);
-  --figure-navy: oklch(31% 0.075 265); --figure-navy-2: oklch(25% 0.07 265); --figure-white: oklch(95% 0.008 90); --figure-ink: oklch(14% 0.02 260);
-  --holo-1: oklch(85% 0.2 140); --holo-2: oklch(94% 0.11 105); --holo-3: oklch(80% 0.15 58); --holo-4: oklch(82% 0.1 238);
-  --bloom-1: oklch(72% 0.15 125 / 0.3); --bloom-2: oklch(60% 0.1 250 / 0.36);
-  --texture-opacity: 0.05;
-  --font-display: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; --font-body: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
-  --font-outlier: "Pretendard Variable", "Pretendard", system-ui, sans-serif; --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
-  --radius-card: 20px; --radius-input: 999px; --radius-pill: 999px; --rule-hair: 1px; --rule-heavy: 2px;
-  --shadow-card: 0 1px 2px oklch(10% 0.02 256 / 0.5);
-  --tracking-display: -0.025em; --display-weight: 700;
+  /* 종이: 흰 바탕, 거의 검정 글자, 따뜻한 회색, 연분홍 패널 */
+  --color-paper: #ffffff; --color-panel: #fef7f9; --color-sky: #fdf5f7;
+  --color-ink: #1b1b1d; --color-ink-2: #3a3934; --color-ink-3: #2f2e2b; --color-muted: #6e6a61; --color-soft: #5d5a53;
+  --color-rule: #e3dfd6; --color-line: #f0eaec; --color-btn-line: #f3dde4;
+  --color-folder: #fae7ec; --color-tab-a: #fbeef2; --color-tab-b: #f8e8ed; --color-num: #c9a7b1; --color-hover: #f3d3dd;
+  --color-mark: rgba(242, 155, 180, 0.38);
+  --color-accent: #e07a97; --color-focus: #1b1b1d;
+  /* 히어로 장면 전용: 아바타 재질과 빛 (캔버스가 읽는다) */
+  --figure-skin: #f6e2d2; --figure-hair: #2a2325; --figure-cheek: #f2a6b8;
+  --figure-navy: #2f3a5c; --figure-navy-2: #27304d; --figure-white: #fbfaf7; --figure-ink: #26202a;
+  --light-key: #fff8f2; --light-fill: #fbe9ee; --light-rim: #dfe8ff; --light-ground: #f6ecef;
+  --font-display: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-body: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --radius-card: 14px; --radius-pill: 999px; --rule-hair: 1px;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.03), 0 10px 28px rgba(30, 25, 20, 0.06);
 }
