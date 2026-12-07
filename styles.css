@@ -297,3 +297,10 @@ html:not(.js) .stage__hint { display: none; }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-top: 72px; padding-top: 14px; border-top: var(--rule-hair) solid var(--color-rule); font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: var(--color-muted); }
 .foot a { display: inline-block; padding: 12px 0; text-decoration: none; color: var(--color-ink); }
 .foot p { max-width: none; }
+/* 맨 위로 단추: 맨 위가 아닐 때만 오른쪽 아래에 뜬다 */
+.to-top { position: fixed; right: max(18px, env(safe-area-inset-right)); bottom: max(18px, env(safe-area-inset-bottom)); z-index: var(--z-nav); width: 46px; height: 46px; display: grid; place-items: center; padding: 0; border: 1.5px solid var(--color-ink); border-radius: 50%; background: var(--color-paper); color: var(--color-ink); box-shadow: var(--shadow-card); cursor: pointer; opacity: 0; visibility: hidden; transform: translateY(10px); transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), visibility 0s linear var(--dur-short); }
+.to-top.on { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+.to-top:hover { background: var(--color-ink); color: var(--color-paper); }
+.to-top:active { transform: scale(0.95); }
+.to-top:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+@media (max-width: 40rem) { .to-top { width: 42px; height: 42px; right: 14px; bottom: 14px; } }

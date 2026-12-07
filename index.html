@@ -707,6 +707,8 @@
 
 </main>
 
+<button class="to-top" type="button" aria-label="맨 위로"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V6M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+
 <script>
 (() => {
   // 탭: 폴더 하나를 누르면 그 패널만 보인다. 주소의 #p0n 도 받는다
@@ -748,6 +750,15 @@
     catch { em.textContent = copy.dataset.copy; }
     setTimeout(() => { em.textContent = '메일 주소 복사'; }, 1800);
   });
+
+  // 맨 위로: 맨 위가 아닐 때만 오른쪽 아래에 보인다
+  const toTop = document.querySelector('.to-top');
+  if (toTop) {
+    const check = () => toTop.classList.toggle('on', window.scrollY > 160);
+    addEventListener('scroll', check, { passive: true });
+    check();
+    toTop.addEventListener('click', () => { window.scrollTo(0, 0); });
+  }
 })();
 </script>
 </body>

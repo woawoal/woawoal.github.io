@@ -142,18 +142,25 @@ function boot(el) {
     const sole = part(new THREE.BoxGeometry(0.26, 0.045, 0.43), white);
     sole.position.set(0.17 * s, 0.022, 0.05);
   }
-  // 팔: 어깨 피벗
+  // 팔: 어깨 피벗 + 팔꿈치 피벗. 손 흔들 땐 팔을 앞으로 내고 아래팔만 든다(단발이 어깨를 덮어 옆으로 들면 머리카락에 가린다)
   const arms = [];
   for (const s of [-1, 1]) {
     const pivot = new THREE.Group();
     pivot.position.set(0.44 * s, 1.70, 0);
-    const sleeve = part(new THREE.CapsuleGeometry(0.085, 0.34, 8, 20), navy, pivot);
-    sleeve.position.y = -0.24;
-    const hand = part(new THREE.SphereGeometry(0.085, 20, 16), skinPlain, pivot);
-    hand.position.y = -0.47;
+    const upper = part(new THREE.CapsuleGeometry(0.085, 0.17, 8, 20), navy, pivot);
+    upper.position.y = -0.13;
+    const elbow = new THREE.Group();
+    elbow.position.y = -0.26;
+    pivot.add(elbow);
+    const fore = part(new THREE.CapsuleGeometry(0.08, 0.17, 8, 20), navy, elbow);
+    fore.position.y = -0.13;
+    const cuff = part(new THREE.CylinderGeometry(0.092, 0.092, 0.06, 20), white, elbow);
+    cuff.position.y = -0.19;
+    const hand = part(new THREE.SphereGeometry(0.085, 20, 16), skinPlain, elbow);
+    hand.position.y = -0.27;
     pivot.rotation.z = 0.16 * s;
     body.add(pivot);
-    arms.push(pivot);
+    arms.push({ pivot, elbow });
   }
   // 머리와 단발
   const head = new THREE.Group();
@@ -269,7 +276,7 @@ function boot(el) {
       head.position.y = HEAD_Y - sq * 1.86 + 0.012 * Math.sin(s.t * Math.PI * 2 * AVATAR.breath - 0.6);
       head.rotation.z = Math.sin(s.t * 0.7) * 0.02;
       head.rotation.x = Math.sin(s.t * 0.9 + 1) * 0.015;
-      for (const [i, a] of arms.entries()) a.rotation.z = REST_ARM * (i ? 1 : -1) + Math.sin(s.t * 1.3 + i * Math.PI) * 0.03;
+      for (const [i, a] of arms.entries()) a.pivot.rotation.z = REST_ARM * (i ? 1 : -1) + Math.sin(s.t * 1.3 + i * Math.PI) * 0.03;
       s.blink -= dt;
       if (s.blink <= 0) { s.blink = AVATAR.blinkEvery * (0.7 + Math.random() * 0.6); s.blinkK = 0.133; }
     }
@@ -281,16 +288,18 @@ function boot(el) {
     if (s.wave >= 0) {
       s.wave += dt;
       const w = s.wave;
-      let arm, tilt = 0, bob = 0;
-      if (w < 0.12) { const k = w / 0.12; arm = REST_ARM + 0.25 * k; body.scale.y = 1 - 0.04 * k; }
-      else if (w < 0.37) { const k = backOut((w - 0.12) / 0.25); arm = REST_ARM + 0.25 + (-2.45 - REST_ARM - 0.25) * k; tilt = -0.1 * k; body.scale.y = 1 - 0.04 * (1 - k); }
-      else if (w < 1.37) { const k = w - 0.37; arm = -2.45 + Math.sin(k * Math.PI * 2 * 4) * 0.45; tilt = -0.1; bob = 0.02 * Math.abs(Math.sin(k * Math.PI * 4)); }
-      else if (w < 1.67) { const k = easeOut((w - 1.37) / 0.3); arm = -2.45 + (REST_ARM + 2.45) * k; tilt = -0.1 * (1 - k); }
-      else { arm = REST_ARM + spring(w - 1.67) * 0.3; tilt = 0; }
-      arms[1].rotation.z = arm;
+      // 손 자세 = 어깨 앞으로(sx) 살짝 바깥(sz) + 팔꿈치 접어 올림(cx) 안쪽으로(cz) → 손이 턱 옆, 앞머리 열림 안에 온다
+      const R = arms[1], UP = { sx: -1.9, sz: 0.2, cx: -0.5, cz: -0.3 };
+      let sx = 0, sz = REST_ARM, cx = 0, cz = 0, tilt = 0, bob = 0;
+      if (w < 0.12) { const k = w / 0.12; sx = -0.15 * k; sz = REST_ARM + 0.16 * k; body.scale.y = 1 - 0.04 * k; }
+      else if (w < 0.37) { const k = backOut((w - 0.12) / 0.25); sx = -0.15 + (UP.sx + 0.15) * k; sz = REST_ARM + 0.16 + (UP.sz - REST_ARM - 0.16) * k; cx = UP.cx * k; cz = UP.cz * k; tilt = -0.1 * k; body.scale.y = 1 - 0.04 * (1 - k); }
+      else if (w < 1.37) { const k = w - 0.37; sx = UP.sx; sz = UP.sz; cx = UP.cx; cz = UP.cz + Math.sin(k * Math.PI * 2 * 3.5) * 0.28; tilt = -0.1; bob = 0.02 * Math.abs(Math.sin(k * Math.PI * 3.5)); }
+      else if (w < 1.67) { const k = 1 - easeOut((w - 1.37) / 0.3); sx = UP.sx * k; sz = REST_ARM + (UP.sz - REST_ARM) * k; cx = UP.cx * k; cz = UP.cz * k; tilt = -0.1 * k; }
+      else { sz = REST_ARM + spring(w - 1.67) * 0.3; }
+      R.pivot.rotation.set(sx, 0, sz); R.elbow.rotation.set(cx, 0, cz);
       head.rotation.z += tilt;
       avatar.position.y = bob;
-      if (w >= WAVE_LEN) { s.wave = -1; arms[1].rotation.z = REST_ARM; avatar.position.y = 0; }
+      if (w >= WAVE_LEN) { s.wave = -1; R.pivot.rotation.set(0, 0, REST_ARM); R.elbow.rotation.set(0, 0, 0); avatar.position.y = 0; }
     }
     controls.update();
     renderer.render(scene, camera);
