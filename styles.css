@@ -427,3 +427,13 @@ html:has(dialog[open]) { overflow: hidden; }
 .stages > li.is-focal h4::before { color: var(--color-ink); }
 .zone__label { display: inline-block; margin-top: 14px; padding: 4px 12px; border: 1.5px dashed var(--color-muted); border-radius: var(--radius-pill); font-size: 12.5px; color: var(--color-ink-2); }
 @media (max-width: 60rem) { .case .p-head { grid-template-columns: 1fr; gap: 20px; } .cs-did { grid-template-columns: 1fr; } .cs-did--wide .cs-list { columns: 1; } .cs-cases { grid-template-columns: 1fr; } .cs-stats { grid-template-columns: 1fr; } .cs-stats li + li { border-left: 0; border-top: 1px solid var(--color-d-line); } .doc { grid-template-columns: 1fr; } .stages { grid-template-columns: 1fr 1fr; } .stages::before { display: none; } .stages > li::before { display: none; } .stages { padding-top: 0; } }
+
+/* ---------- 영상 (12-18: 소개 영상 5편 임베드) ---------- */
+.videos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: clamp(40px, 5vw, 72px); }
+.vid { margin: 0; min-width: 0; border-radius: 18px; overflow: clip; background: #fff; border: 2px solid var(--color-ink); box-shadow: var(--shadow-card); }
+.vid--wide { grid-column: 1 / -1; }
+.vid video { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--color-dark); }
+.vid figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; padding: 12px 18px 14px; border-top: 1px solid var(--color-line-2); font-size: 15px; color: var(--color-ink-2); }
+.vid figcaption b { font-weight: 700; color: var(--color-ink); }
+.vid figcaption span { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.06em; color: var(--color-muted); }
+@media (max-width: 60rem) { .videos { grid-template-columns: 1fr; gap: 18px; } }

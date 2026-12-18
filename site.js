@@ -165,3 +165,9 @@
     new IntersectionObserver((es) => { if (es[0].isIntersecting) start(); }, { rootMargin: '400px' }).observe(kit);
   }
 })();
+
+// 영상: 하나를 틀면 나머지는 멈춘다
+(() => {
+  const vids = [...document.querySelectorAll('.vid video')];
+  vids.forEach((v) => v.addEventListener('play', () => vids.forEach((o) => { if (o !== v) o.pause(); })));
+})();
